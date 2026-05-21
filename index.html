@@ -49,15 +49,19 @@
 
             <a href="#servicos">Serviços</a>
 
+            <a href="#adocao">Adoção</a>
+
             <a href="#contato">Contato</a>
+
+            <a href="#app">App</a>
 
         </nav>
 
-        <button class="header-btn">
+        <a href="#app" class="header-btn">
 
             Agendar pelo App
 
-        </button>
+        </a>
 
     </header>
 
@@ -276,57 +280,171 @@
 
     </section>
 
+    <!-- ADOÇÃO -->
+
+    <section class="adocao"
+    id="adocao">
+
+        <div class="section-title fade-up">
+
+            <h2>
+                Adoção de Cães
+            </h2>
+
+        </div>
+
+        <p class="section-description fade-up">
+            Cada patinha merece um lar com carinho, conforto e respeito.
+            Conheça nossos amigos prontos para adoção e sinta o amor que cada um traz.
+        </p>
+
+        <div class="adocao-grid">
+
+            <div class="adocao-card fade-up">
+
+                <img src="https://images.unsplash.com/photo-1517849845537-4d257902454a?q=80&w=1600&auto=format&fit=crop" alt="Cachorro para adoção">
+
+                <div class="adocao-content">
+
+                    <h3>Lua</h3>
+
+                    <span>4 anos • Porte médio</span>
+
+                    <p>
+                        Carinhosa, tranquila e gosta de brincar no jardim.
+                    </p>
+
+                </div>
+
+            </div>
+
+            <div class="adocao-card fade-up">
+
+                <img src="https://images.unsplash.com/photo-1517423440428-a5a00ad493e8?q=80&w=1600&auto=format&fit=crop" alt="Cachorro para adoção">
+
+                <div class="adocao-content">
+
+                    <h3>Nino</h3>
+
+                    <span>2 anos • Porte pequeno</span>
+
+                    <p>
+                        Alegre, sociável e pronto para ser seu novo melhor amigo.
+                    </p>
+
+                </div>
+
+            </div>
+
+            <div class="adocao-card fade-up">
+
+                <img src="https://images.unsplash.com/photo-1518717758536-85ae29035b6d?q=80&w=1600&auto=format&fit=crop" alt="Cachorro para adoção">
+
+                <div class="adocao-content">
+
+                    <h3>Sol</h3>
+
+                    <span>1 ano • Porte grande</span>
+
+                    <p>
+                        Leal e protetor, ideal para famílias que querem amor e companhia.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <button class="social-btn fade-up">
+            Quero adotar agora
+        </button>
+
+    </section>
+
     <!-- APP -->
 
-    <section class="app">
+    <section class="app"
+    id="app">
 
         <div class="app-container">
 
-            <div class="fade-up">
+            <div class="app-info fade-up">
 
                 <h2>
-
-                    Agende pelo nosso app
-
+                    Agende com carinho pelo nosso app
                 </h2>
 
                 <p>
-
-                    Um jeito moderno,
-                    simples e seguro
-                    de cuidar do seu melhor amigo.
-
+                    Um app amigável e empático para cuidar do seu pet com atenção.
+                    Escolha o serviço, dia e horário, e informe se prefere buscar ou se iremos levar seu pet.
                 </p>
 
                 <div class="app-list">
 
                     <div>
-                        ✓ Escolha o serviço
+                        ✓ Seleção de serviços acolhedora
                     </div>
 
                     <div>
-                        ✓ Veja horários disponíveis
+                        ✓ Agendamento rápido e transparente
                     </div>
 
                     <div>
-                        ✓ Agende rapidamente
+                        ✓ Atendimento gentil para cada família
                     </div>
 
                     <div>
-                        ✓ Receba lembretes automáticos
+                        ✓ Confirmação por mensagem ou e-mail
                     </div>
 
                 </div>
 
             </div>
 
-            <div class="phone fade-up">
+            <div class="app-card fade-up">
 
-                <div class="phone-screen">
+                <div class="phone">
 
-                    <img src="https://images.unsplash.com/photo-1548199973-03cce0bbc87b?q=80&w=1600&auto=format&fit=crop">
+                    <div class="phone-screen">
+
+                        <img src="https://images.unsplash.com/photo-1548199973-03cce0bbc87b?q=80&w=1600&auto=format&fit=crop" alt="App de agendamento de pet shop">
+
+                    </div>
 
                 </div>
+
+                <form id="appForm" class="app-form">
+
+                    <h3>Solicitar agendamento</h3>
+
+                    <input type="text" name="name" placeholder="Seu nome" required>
+
+                    <input type="email" name="email" placeholder="Seu e-mail" required>
+
+                    <input type="datetime-local" name="datetime" required>
+
+                    <select name="service" required>
+                        <option value="" disabled selected>Tipo de serviço</option>
+                        <option value="banho">Banho Premium</option>
+                        <option value="tosa">Tosa Especializada</option>
+                        <option value="hotel">Hotel & Day Care</option>
+                        <option value="consulta">Consulta de Bem-estar</option>
+                    </select>
+
+                    <select name="pickup" required>
+                        <option value="" disabled selected>Buscar ou vamos levar?</option>
+                        <option value="buscar">Eu busco</option>
+                        <option value="levar">Vocês levam</option>
+                    </select>
+
+                    <textarea name="notes" placeholder="Observações sobre seu pet"></textarea>
+
+                    <button type="submit" class="btn-primary">
+                        Enviar agendamento
+                    </button>
+
+                </form>
 
             </div>
 

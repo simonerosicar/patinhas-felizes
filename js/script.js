@@ -2,21 +2,47 @@
 
 const formulario =
 document.getElementById('formulario');
+const appForm =
+document.getElementById('appForm');
 
-formulario.addEventListener(
-'submit',
+if (formulario) {
+    formulario.addEventListener(
+    'submit',
 
-function(event){
+    function(event){
 
-    event.preventDefault();
+        event.preventDefault();
 
-    alert(
-    'Mensagem enviada com sucesso!'
-    );
+        alert(
+        'Mensagem enviada com sucesso! Em breve responderemos com carinho.'
+        );
 
-    formulario.reset();
+        formulario.reset();
 
-});
+    });
+}
+
+if (appForm) {
+    appForm.addEventListener('submit', function(event){
+        event.preventDefault();
+
+        const name = appForm.querySelector('input[name="name"]').value.trim();
+        const service = appForm.querySelector('select[name="service"]').value;
+        const serviceLabels = {
+            banho: 'Banho Premium',
+            tosa: 'Tosa Especializada',
+            hotel: 'Hotel & Day Care',
+            consulta: 'Consulta de Bem-estar'
+        };
+        const serviceLabel = serviceLabels[service] || service;
+
+        alert(
+            `Obrigado ${name || 'cliente'}! Seu agendamento de ${serviceLabel} foi recebido com carinho. Em breve entraremos em contato para confirmar.`
+        );
+
+        appForm.reset();
+    });
+}
 
 // ANIMACAO SCROLL
 
